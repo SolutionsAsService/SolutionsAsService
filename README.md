@@ -1,10 +1,10 @@
 - @SolutionsAsService, full stack engineer and CFO at shadw.
-- knowledge regarding Workflow Automation, C/C++/C#, Rust, Network Protocols, CSS, HTML, JS/TS, Arduino/ESP32, YAML CAI (Ansible/Terraform), Node.js/NPM, React/Next.js/Vue/Svelte, Docker/K8s, Hyperscaler Services/DevOps/Vercel, Redis, SQL/noSQL, Mongo, Redis, COBOL, Python, blockchains, CAD design, Shell/Bash, Jupyter (Notebook), REST/GraphQL, Make(file)/documentation, financial software, server assembly (+ more)
-- interested in local and distributed computing, networks, and data structures for their application in preserving and disseminating history, science and knowledge for everyone. 
-- built [Learn Ruby](https://learnruby.shadw.app), Ruby and Rails lessons whose examples were run for real, as part of learning Ruby (Rails).
-- currently learning GDScript, RouterOS Script, iroh, Ruby (Rails), Tailwind, Jinja, PHP, Angular, Go, Perl, Lua, ASM/WASM, Clojure, Elixer, Dart etc.
-- 💜 I’m looking to collaborate on preserving and teaching human history forever in way that can be seen from all perspectives 
--  message me here on GitHub if you are interested in of the projects. (autheo, shadw, defense mapping)
+- Most used: Rust, JS/TS, Node.js/NPM, React/Next.js, Shell/Bash, YAML (Ansible/Terraform), Docker/K8s, Hyperscaler Services/DevOps/Vercel, REST/GraphQL, SQL/noSQL, Redis, Network Protocols, HTML, CSS, Python, Workflow Automation, Make(file)/documentation.
+- Also used, less often: C/C++/C#, Vue/Svelte, Mongo, Arduino/ESP32, blockchains, CAD design, Jupyter (Notebook), financial software, COBOL, server assembly (+ more).
+- interested in local and distributed computing, networks, and data structures for their application in preserving and disseminating history, science and knowledge for everyone.
+- currently learning Ruby (Rails), GDScript, RouterOS Script, iroh, Tailwind, Jinja, PHP, Angular, Go, Perl, Lua, ASM/WASM, Clojure, Elixir, Dart etc.
+- 💜 I’m looking to collaborate on preserving and teaching human history forever in a way that can be seen from all perspectives.
+- message me here on GitHub if you are interested in any of the projects (autheo, shadw, defense mapping). Credit only SolutionsAsService.
 
 <!---
 SolutionsAsService/SolutionsAsService is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
